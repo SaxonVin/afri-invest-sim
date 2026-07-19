@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: afri-invest-sim
+    env: node
+    plan: free
+    buildCommand: npm install && npm run seed
+    startCommand: npm start
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true

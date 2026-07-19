@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AfriInvest Sim — Fractional Stock Investment Simulation</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="ticker-wrap">
+  <div class="ticker" id="ticker">Loading market data...</div>
+</div>
+
+<div class="auth-page">
+  <div class="brand">
+    <h1>AfriInvest<span>Sim</span></h1>
+    <p>Practice fractional investing across Nigeria &amp; African markets — risk free, ₦100,000 starting balance.</p>
+  </div>
+
+  <div class="auth-card">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="login">Log In</button>
+      <button class="tab-btn" data-tab="register">Register</button>
+    </div>
+
+    <form id="loginForm" class="tab-panel active">
+      <label>Username</label>
+      <input type="text" id="loginUsername" required>
+      <label>Password</label>
+      <input type="password" id="loginPassword" required>
+      <button type="submit">Log In</button>
+      <p class="error" id="loginError"></p>
+    </form>
+
+    <form id="registerForm" class="tab-panel">
+      <label>Choose a Username</label>
+      <input type="text" id="registerUsername" required>
+      <label>Choose a Password (4+ characters)</label>
+      <input type="password" id="registerPassword" required>
+      <button type="submit">Create Account</button>
+      <p class="error" id="registerError"></p>
+    </form>
+  </div>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
